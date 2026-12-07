@@ -16,8 +16,8 @@ sent anywhere.
 | check | how | when it fails |
 |---|---|---|
 | the server answers | any call | the person turns access on: menu bar ▸ **Assistant** ▸ Read only, or Read and change. Off means no socket at all |
-| traffic can arrive | `status` ▸ `readiness` | not `on`: the app's window shows the setup steps. Approving the network extension is a click in System Settings that only the person can make |
-| a change is allowed | `status` ▸ access | Read only refuses every change and names the setting. Ask the person; do not work around it |
+| traffic can arrive | `status` ▸ `readiness` | not `ready` (`readinessMessage` says why): the app's window shows the setup steps. Approving the network extension is a click in System Settings that only the person can make |
+| a change is allowed | `status` ▸ `assistantAccess` (`read` or `full`) | Read only refuses every change and names the setting. Ask the person; do not work around it |
 
 A login agent holds the socket while access is on: it answers what the tools are while the app is closed and starts the
 app on the first real call.
