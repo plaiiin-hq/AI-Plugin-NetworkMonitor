@@ -1,0 +1,18 @@
+{
+  "name": "plaiiin-network-monitor",
+  "description": "See the network traffic of the Mac you are working on. `network-monitor` answers from the running plaiiin Network Monitor app: which apps connect to which servers and who connects in, where the servers are, the local network, the route to a server, and who signed each app. It can set the window's filter and views when the person allows changes. Observe only: it cannot block a connection.",
+  "author": {
+    "name": "Plaiiin"
+  },
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "network-monitor": {
+      "type": "stdio",
+      "command": "/usr/bin/nc",
+      "args": [
+        "-U",
+        "${HOME}/Library/Group Containers/LA8GX8Y3R9.group.plaiiin/run/nm-mcp.sock"
+      ]
+    }
+  }
+}

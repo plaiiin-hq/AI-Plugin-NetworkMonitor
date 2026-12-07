@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "plaiiin-network-monitor",
+  "description": "plaiiin Network Monitor for Claude Code: ask which apps on your Mac talk to which servers, and get the answer from the running app.",
+  "owner": {
+    "name": "Plaiiin"
+  },
+  "plugins": [
+    {
+      "name": "plaiiin-network-monitor",
+      "description": "Which apps connect where on the Mac you are working on: flows, places, the local network, routes, who signed each app. Observe only.",
+      "author": {
+        "name": "Plaiiin"
+      },
+      "category": "productivity",
+      "source": "./",
+      "homepage": "https://github.com/plaiiin-hq/AI-Plugin-NetworkMonitor",
+      "license": "Apache-2.0"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "network-monitor": {
+      "type": "stdio",
+      "command": "/usr/bin/nc",
+      "args": [
+        "-U",
+        "${HOME}/Library/Group Containers/LA8GX8Y3R9.group.plaiiin/run/nm-mcp.sock"
+      ]
+    }
+  }
+}

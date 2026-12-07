@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "plaiiin-network-monitor",
+  "version": "1.0.0",
+  "description": "Ask which apps on this Mac talk to which servers, through plaiiin Network Monitor.",
+  "author": {
+    "name": "Plaiiin",
+    "url": "https://plaiiin.com"
+  },
+  "homepage": "https://github.com/plaiiin-hq/AI-Plugin-NetworkMonitor",
+  "repository": "https://github.com/plaiiin-hq/AI-Plugin-NetworkMonitor",
+  "license": "Apache-2.0",
+  "keywords": [
+    "macos",
+    "network",
+    "connections",
+    "network-monitor"
+  ]
+}

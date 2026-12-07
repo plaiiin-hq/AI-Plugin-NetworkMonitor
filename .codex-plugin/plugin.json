@@ -1,0 +1,31 @@
+{
+  "name": "plaiiin-network-monitor",
+  "version": "1.0.0",
+  "description": "Ask which apps on this Mac talk to which servers, through plaiiin Network Monitor.",
+  "author": {
+    "name": "Plaiiin"
+  },
+  "homepage": "https://github.com/plaiiin-hq/AI-Plugin-NetworkMonitor",
+  "repository": "https://github.com/plaiiin-hq/AI-Plugin-NetworkMonitor",
+  "license": "Apache-2.0",
+  "keywords": [
+    "macos",
+    "network",
+    "connections",
+    "network-monitor"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "plaiiin Network Monitor",
+    "shortDescription": "Which apps on a Mac talk to which servers",
+    "longDescription": "Ask about the Mac's network traffic and get the answer from the running app: apps, servers, places, the local network, routes. Observe only.",
+    "developerName": "Plaiiin",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://plaiiin.com"
+  }
+}
