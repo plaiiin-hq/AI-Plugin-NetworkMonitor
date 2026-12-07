@@ -6,8 +6,9 @@ description: Use when the question is about the network traffic of the Mac you a
 # The network traffic of the Mac you are working on
 
 plaiiin Network Monitor shows which apps connect to which servers, and who connects in, across the whole Mac. This
-plugin reaches the running app over MCP on a Unix socket. Everything is answered from the person's own Mac; nothing is
-sent anywhere.
+plugin reaches the running app over MCP on a Unix socket. The app answers from the person's own Mac and sends nothing
+anywhere itself; what a tool returns (app names, addresses, host names, program paths) goes into this conversation like
+anything else you read.
 
 **It observes only.** No tool blocks, closes or changes a connection.
 
@@ -19,8 +20,7 @@ sent anywhere.
 | traffic can arrive | `status` ▸ `readiness` | not `ready` (`readinessMessage` says why): the app's window shows the setup steps. Approving the network extension is a click in System Settings that only the person can make |
 | a change is allowed | `status` ▸ `assistantAccess` (`read` or `full`) | Read only refuses every change and names the setting. Ask the person; do not work around it |
 
-A login agent holds the socket while access is on: it answers what the tools are while the app is closed and starts the
-app on the first real call.
+The app must be running. If nothing answers although access is on, ask the person to open plaiiin Network Monitor.
 
 ## Reading the traffic
 
@@ -59,7 +59,7 @@ that dialog is the person's; no tool can make it. `show_access` brings them to t
 
 ## What it refuses, and what that means
 
-- No answer at all: access is Off, or the app is not installed.
+- No answer at all: access is Off, the app is not running or not installed, or it is an older version than this plugin needs (the person updates the app).
 - "Read only": the person allowed reading, not changes.
-- An unknown filter word: the refusal lists the allowed ones.
+- A wrong value for `direction`, `where` or `protocol`: the refusal lists the allowed ones. A field the tool does not know is ignored, so read the returned filter to see what was set.
 - A place for an address: the country and city come from an offline database. A VPN or a content network can show another place than the real one. Say so when it matters.

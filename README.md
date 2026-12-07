@@ -24,13 +24,14 @@ Codex uses the same `network-monitor` skill and local Unix-socket MCP connection
 
 ## What you need
 
-The app itself, plaiiin Network Monitor, and its assistant access turned on: menu bar ▸ **Assistant** ▸ Read only, or
+The app itself, plaiiin Network Monitor, running, and its assistant access turned on: menu bar ▸ **Assistant** ▸ Read only, or
 Read and change. It is off until you turn it on, and off means the socket is not served at all.
 
 ## What it will not do
 
 It observes. It cannot block, close or change a connection. With Read only it cannot change anything in the app
-either. Nothing leaves your Mac: every answer comes from the app running on it.
+either. The app sends nothing anywhere: every answer comes from the app running on your Mac. What the assistant reads
+from it (app names, addresses, host names) becomes part of your conversation with that assistant, like any file it reads.
 
 ## What it can do
 
